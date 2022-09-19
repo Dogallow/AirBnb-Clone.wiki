@@ -1,3 +1,3 @@
-Welcome to the AirBnb-Clone wiki!
-Spots
+Feature List:
+Spots,
 Reviews
