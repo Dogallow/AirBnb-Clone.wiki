@@ -1,4 +1,4 @@
-#User Authentication
+##User Authentication
 -New users can create an account with first name, last name, a username, email address, and password. Upon submitting the signup form with invalid data, users will be informed about the validations they failed to pass.
 -New users without an account can log in as demo users.
 -Existing users can log in to their account.
