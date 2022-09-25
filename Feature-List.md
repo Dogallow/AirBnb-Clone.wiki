@@ -9,7 +9,13 @@
 -Aerobnb is a platform for learning about the universe in a fun way. Every user who has a casual interest in space can learn a little more about the universe.
 -There is a splash page for Aerobnb. On the splash page, users could explore the photos submitted.
 -Users can click on a single spot and access more details about that specific spot.
+-Users can create their own spot in the universe.
+--Authorized Users can edit their spots.
+--Authorized Users can delete the spots that they own.
 
-Feature List:
-Spots,
-Reviews
+#Reviews
+-Reviews are able to be seen by anyone who visits a specific spot.
+-Only logged in users can upload a review.
+-Authorized Users can edit their own review.
+-Authorized Users can delete their own review.
+
